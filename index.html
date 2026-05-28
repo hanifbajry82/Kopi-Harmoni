@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kopi Harmoni</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Kopi Harmoni Home">
+        <span class="brand-mark" aria-hidden="true">☕</span>
+        <span class="brand-text">Kopi Harmoni</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span class="nav-toggle-lines" aria-hidden="true"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary">
+        <a class="nav-link" href="#home" data-link>Home</a>
+        <a class="nav-link" href="#menu" data-link>Menu</a>
+        <a class="nav-link" href="#about" data-link>About Us</a>
+        <a class="nav-link" href="#contact" data-link>Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HOME -->
+    <section class="hero" id="home" aria-label="Home">
+      <div class="container hero-grid">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow">Kopi • Cowork • Cozy</p>
+          <h1>Sip, Chat, Harmony</h1>
+          <p class="lead">
+            A minimalist coffee haven designed for calm conversations, focused work, and warm moments.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact" data-link>Reserve Now</a>
+            <a class="btn btn-ghost" href="#menu" data-link>Explore Menu</a>
+          </div>
+
+          <div class="hero-stats" role="list">
+            <div class="stat" role="listitem">
+              <div class="stat-value">12+</div>
+              <div class="stat-label">Signature Drinks</div>
+            </div>
+            <div class="stat" role="listitem">
+              <div class="stat-value">Cozy</div>
+              <div class="stat-label">Coworking Corners</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media" data-reveal>
+          <div class="media-frame">
+            <img
+              src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1400&q=80"
+              alt="Cafe ambiance with coffee" />
+            <div class="media-overlay" aria-hidden="true"></div>
+            <div class="media-badge">
+              <span class="dot" aria-hidden="true"></span>
+              <span>Today’s Special: Leaf Matcha</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-wave" aria-hidden="true"></div>
+    </section>
+
+    <!-- MENU -->
+    <section class="section" id="menu" aria-label="Menu">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2>Our Menu</h2>
+          <p class="muted">Coffee, tea, and snacks—crafted with simple ingredients and a gentle touch.</p>
+        </div>
+
+        <div class="menu-tabs" aria-label="Menu categories">
+          <button class="tab is-active" type="button" data-filter="all">All</button>
+          <button class="tab" type="button" data-filter="coffee">Coffee</button>
+          <button class="tab" type="button" data-filter="tea">Tea</button>
+          <button class="tab" type="button" data-filter="snack">Snacks</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid" data-reveal>
+          <!-- Coffee -->
+          <article class="menu-card" data-category="coffee">
+            <img
+              src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80"
+              alt="Cappuccino" />
+            <div class="menu-card-body">
+              <h3>Cappuccino</h3>
+              <p class="desc">Velvety foam, balanced espresso, comforting finish.</p>
+            </div>
+            <div class="menu-card-footer">
+              <span class="price">Rp 28k</span>
+              <button class="add" type="button" data-add="Cappuccino">
+                Add
+              </button>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="coffee">
+            <img
+              src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=900&q=80"
+              alt="Latte" />
+            <div class="menu-card-body">
+              <h3>Vanilla Latte</h3>
+              <p class="desc">Creamy vanilla aroma with a smooth, warm sip.</p>
+            </div>
+            <div class="menu-card-footer">
+              <span class="price">Rp 32k</span>
+              <button class="add" type="button" data-add="Vanilla Latte">Add</button>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="coffee">
+            <img
+              src="https://images.unsplash.com/photo-1505577412784-5d3e8b6b8df0?auto=format&fit=crop&w=900&q=80"
+              alt="Iced Coffee" />
+            <div class="menu-card-body">
+              <h3>Iced Brew</h3>
+              <p class="desc">Bright, clean extraction—perfect for slow afternoons.</p>
+            </div>
+            <div class="menu-card-footer">
+              <span class="price">Rp 30k</span>
+              <button class="add" type="button" data-add="Iced Brew">Add</button>
+            </div>
+          </article>
+
+          <!-- Tea -->
+          <article class="menu-card" data-category="tea">
+            <img
+              src="https://images.unsplash.com/photo-1524594157360-3c1b7f6d2b1f?auto=format&fit=crop&w=900&q=80"
+              alt="Matcha" />
+            <div class="menu-card-body">
+              <h3>Leaf Matcha</h3>
+              <p class="desc">Earthy matcha with a creamy swirl and gentle sweetness.</p>
+            </div>
+            <div class="menu-card-footer">
+              <span class="price">Rp 26k</span>
+              <button class="add" type="button" data-add="Leaf Matcha">Add</button>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="tea">
+            <img
+              src="https://images.unsplash.com/photo-1541664770-5f7f74a1b6b3?auto=format&fit=crop&w=900&q=80"
+              alt="Earl Grey" />
+            <div class="menu-card-body">
+              <h3>Earl Grey Tea</h3>
+              <p class="desc">Bergamot notes for a calm, aromatic break.</p>
+            </div>
+            <div class="menu-card-footer">
+              <span class="price">Rp 24k</span>
+              <button class="add" type="button" data-add="Earl Grey Tea">Add</button>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="tea">
+            <img
+              src="https://images.unsplash.com/photo-1518977956815-dee8d2b3d1d9?auto=format&fit=crop&w=900&q=80"
+              alt="Jasmine Tea" />
+            <div class="menu-card-body">
+              <h3>Jasmine Tea</h3>
+              <p class="desc">Light floral sip—fresh, airy, and soothing.</p>
+            </div>
+            <div class="menu-card-footer">
+              <span class="price">Rp 23k</span>
+              <button class="add" type="button" data-add="Jasmine Tea">Add</button>
+            </div>
+          </article>
+
+          <!-- Snacks -->
+          <article class="menu-card" data-category="snack">
+            <img
+              src="https://images.unsplash.com/photo-1523289333742-be114f5c08a5?auto=format&fit=crop&w=900&q=80"
+              alt="Croissant" />
+            <div class="menu-card-body">
+              <h3>Butter Croissant</h3>
+              <p class="desc">Flaky layers with a warm, buttery aroma.</p>
+            </div>
+            <div class="menu-card-footer">
+              <span class="price">Rp 18k</span>
+              <button class="add" type="button" data-add="Butter Croissant">Add</button>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="snack">
+            <img
+              src="https://images.unsplash.com/photo-1509440159598-0249088772ff?auto=format&fit=crop&w=900&q=80"
+              alt="Cheesecake" />
+            <div class="menu-card-body">
+              <h3>Honey Cheesecake</h3>
+              <p class="desc">Creamy and lightly sweet—perfect pairing for tea.</p>
+            </div>
+            <div class="menu-card-footer">
+              <span class="price">Rp 26k</span>
+              <button class="add" type="button" data-add="Honey Cheesecake">Add</button>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="snack">
+            <img
+              src="https://images.unsplash.com/photo-1522770179533-24471fcdba45?auto=format&fit=crop&w=900&q=80"
+              alt="Sandwich" />
+            <div class="menu-card-body">
+              <h3>Garden Sandwich</h3>
+              <p class="desc">Fresh veggies with a savory, satisfying bite.</p>
+            </div>
+            <div class="menu-card-footer">
+              <span class="price">Rp 20k</span>
+              <button class="add" type="button" data-add="Garden Sandwich">Add</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="cart-toast" id="cartToast" role="status" aria-live="polite" hidden>
+          Added <span class="toast-item" id="toastItem"></span> to your reservation.
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section section-alt" id="about" aria-label="About Us">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-copy" data-reveal>
+            <div class="section-head">
+              <h2>About Kopi Harmoni</h2>
+              <p class="muted">
+                Kopi Harmoni is more than a café—it's a cozy coworking sanctuary. We believe harmony is built
+                from small rituals: a warm cup, a shared conversation, and a quiet corner to focus.
+              </p>
+            </div>
+
+            <ul class="feature-list">
+              <li>
+                <span class="feature-ic" aria-hidden="true">🫶</span>
+                <div>
+                  <strong>Cozy atmosphere</strong>
+                  <p class="muted">Soft lighting, calm music, and comfortable seating.</p>
+                </div>
+              </li>
+              <li>
+                <span class="feature-ic" aria-hidden="true">💻</span>
+                <div>
+                  <strong>Coworking concept</strong>
+                  <p class="muted">Work-friendly tables and reliable power for your focus sessions.</p>
+                </div>
+              </li>
+              <li>
+                <span class="feature-ic" aria-hidden="true">🌿</span>
+                <div>
+                  <strong>Leaf-green calm</strong>
+                  <p class="muted">A touch of greenery that makes every sip feel lighter.</p>
+                </div>
+              </li>
+            </ul>
+
+            <a class="btn btn-primary" href="#contact" data-link>Visit & Reserve</a>
+          </div>
+
+          <div class="about-media" data-reveal>
+            <div class="photo-grid">
+              <figure class="photo">
+                <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=900&q=80" alt="Interior cafe" />
+              </figure>
+              <figure class="photo">
+                <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=900&q=80" alt="Coffee counter" />
+              </figure>
+              <figure class="photo">
+                <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80" alt="Cozy seating" />
+              </figure>
+              <figure class="photo photo-wide">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="Coworking corner" />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact" aria-label="Contact">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2>Contact & Reservations</h2>
+          <p class="muted">Send us a message and we’ll help you plan a calm visit.</p>
+        </div>
+
+        <div class="contact-grid">
+          <form class="card form" data-reveal id="contactForm">
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required />
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Reservation details or questions" required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Send Message</button>
+              <p class="form-hint muted" id="formHint" aria-live="polite"></p>
+            </div>
+          </form>
+
+          <div class="card map" data-reveal>
+            <div class="map-head">
+              <h3>Find us</h3>
+              <p class="muted">Kopi Harmoni • Leaf-green street corner</p>
+            </div>
+
+            <div class="map-embed" aria-label="Google map">
+              <iframe
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63286.85760046327!2d106.7940731!3d-6.3029137!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e4574c5a2c2b5f3%3A0x7b3c6b0a0a0a0a0a!2sCafe!5e0!3m2!1sen!2sid!4v1690000000000!5m2!1sen!2sid"
+                width="100%"
+                height="320"
+                style="border:0; border-radius: 16px;"
+                allowfullscreen=""
+                aria-hidden="false"></iframe>
+            </div>
+
+            <div class="contact-details">
+              <div>
+                <div class="label">Phone</div>
+                <div class="value">+62 812-3456-7890</div>
+              </div>
+              <div>
+                <div class="label">Opening Hours</div>
+                <div class="value">Mon–Sun: 08:00–21:00</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" aria-label="Footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true">☕</span>
+          <span>Kopi Harmoni</span>
+        </div>
+        <p class="muted">Sip, chat, harmony—every day.</p>
+      </div>
+
+      <div class="social" aria-label="Social media">
+        <a class="social-link" href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          Instagram
+        </a>
+        <a class="social-link" href="#" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          Facebook
+        </a>
+        <a class="social-link" href="#" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+          TikTok
+        </a>
+      </div>
+
+      <div class="copyright muted">© <span id="year"></span> Kopi Harmoni. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
+
